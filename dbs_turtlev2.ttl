@@ -1,0 +1,458 @@
+@prefix : <https://DBS_namespace_penguin.org/> . 
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix wk: <https://en.wikipedia.org/wiki/> .
+
+
+# Properties
+
+# Efferent connections
+
+:output_long rdf:type rdf:Property .
+:output_medium rdf:type rdf:Property .
+:output_short rdf:type rdf:Property . 
+:output_very_short rdf:type rdf:Property .
+
+
+:output_general rdf:type rdf:Property .
+
+
+# Hierarchical structures 
+
+:Part_of_area rdf:type rdf:Property .
+:Part_of_system rdf:type rdf:Property .
+:Part_of_structure rdf:type rdf:Property .
+
+
+# Classes
+
+# JS_graphv3 only allows one class at a time
+
+:Brain_area rdf:type rdfs:Class .
+:Brain_system rdf:type rdfs:Class .
+:Brain_structure rdf:type rdfs:Class .
+:Cell_group rdf:type rdfs:Class .
+
+# These must always be secondary or tertiary classes, otherwise Cytoscape selector breaks
+
+:PD_implication rdf:type rdfs:Class .
+:Target_DBS rdf:type rdfs:Class .
+
+
+# Brain area 
+
+wk:Cerebral_cortex
+    rdf:type :Brain_area .
+
+
+# Brain systems
+
+wk:Basal_forebrain
+    rdf:type :Brain_system ;
+    :Part_of_area wk:Cerebral_cortex .
+
+
+wk:Hippocampal_formation
+    rdf:type :Brain_system ;
+    :Part_of_area wk:Cerebral_cortex .
+
+wk:Basal_ganglia
+    rdf:type :Brain_system .
+
+
+#Brain structures 
+
+# In Cerebral_cortex
+
+wk:Prefrontal_cortex
+    rdf:type :Brain_structure ;
+    :output_long wk:Amygdala ;
+    :output_long wk:Entorhinal_cortex ;
+    :output_long wk:Medial_dorsal_nucleus ;
+    :output_long wk:Lateral_hypothalamus ;
+    :output_short wk:Premotor_cortex ;
+
+
+    :Part_of_area wk:Cerebral_cortex .
+
+wk:Parahippocampal_gyrus
+    rdf:type :Brain_structure ;
+    rdf:type :PD_implication ;
+
+    :output_short wk:Dentate_gyrus ;
+    :output_very_short wk:Hippocampus ;
+
+    :Part_of_area wk:Cerebral_cortex .
+
+wk:Insular_cortex
+    rdf:type :Brain_structure ;
+    rdf:type :PD_implication ;
+
+    :output_medium wk:Amygdala ; # broad 
+
+    :Part_of_area wk:Cerebral_cortex .
+
+wk:Pre_supplementary_motor_area
+    rdf:type :Brain_structure ;
+    rdf:type :PD_implication ;
+
+    :output_short wk:Prefrontal_cortex ;
+
+    :Part_of_area wk:Cerebral_cortex .
+
+wk:Primary_motor_cortex
+    rdf:type :Brain_structure ;
+    
+    :output_long wk:Putamen ;
+    :output_long wk:Subthalamic_nucleus ;
+    :output_long wk:Pontine_nuclei ;
+    :output_very_short wk:Premotor_cortex ;
+
+    :Part_of_area wk:Cerebral_cortex .
+
+wk:Premotor_cortex
+    rdf:type :Brain_structure ;
+
+    :output_very_short wk:Primary_motor_cortex ;
+    :output_short wk:Prefrontal_cortex ;
+    :output_long wk:Striatum ;
+    :output_long wk:Ventral_nuclear_group ;
+
+    :Part_of_area wk:Cerebral_cortex .
+
+
+
+
+
+# In Basal forebrain 
+
+wk:Nucleus_basalis
+    rdf:type :Cell_group ;
+    rdf:type :PD_implication ;
+    
+    :output_medium wk:Cerebral_cortex ; # broad 
+    # inputs are from SN, Locus_ceruleus & Dorsal_raphe_nucleus remove if too busy 
+
+    :Part_of_system wk:Basal_forebrain .
+
+wk:Nucleus_accumbens
+    rdf:type :Cell_group ;
+
+    :output_short wk:Globus_pallidus ; # broad 
+
+    :Part_of_system wk:Basal_forebrain .
+
+wk:Anterior_olfactory_nucleus
+    rdf:type :Cell_group ;
+    rdf:type :PD_implication ;
+
+    :Part_of_system wk:Basal_forebrain .
+
+
+# In Hippocampal_formation
+
+wk:Entorhinal_cortex 
+    rdf:type :Brain_structure ;
+
+    :output_very_short wk:Hippocampus ;
+    :output_medium wk:Anterior_olfactory_nucleus ;
+    :output_very_short wk:Dentate_gyrus ;
+
+    :Part_of_system wk:Hippocampal_formation .
+
+wk:Hippocampus
+    rdf:type :Brain_structure ;
+
+    :output_medium wk:Basolateral_amygdala ;
+    :output_medium wk:Nucleus_accumbens ;
+    :output_medium wk:Anterior_olfactory_nucleus ;
+    :output_very_short wk:Parahippocampal_gyrus ;
+
+    :Part_of_system wk:Hippocampal_formation .
+
+wk:Dentate_gyrus
+    rdf:type :Brain_structure ;
+
+    :output_very_short wk:Hippocampus ;
+
+    :Part_of_system wk:Hippocampal_formation .
+
+
+# In Basal ganglia 
+
+wk:Globus_pallidus
+    rdf:type :Brain_structure ;
+
+    :output_long wk:Pre_supplementary_motor_area ;
+
+    :Part_of_system wk:Basal_ganglia .
+
+
+wk:Substantia_nigra
+    rdf:type :Brain_structure ;
+
+    :Part_of_system wk:Basal_ganglia .
+
+
+wk:Striatum
+    rdf:type :Brain_structure ;
+    
+    :output_long wk:Premotor_cortex ;        # broad
+
+    :Part_of_system wk:Basal_ganglia .
+
+
+# No group
+
+wk:Pons
+    rdf:type :Brain_structure .
+
+wk:Amygdala
+    rdf:type :Brain_structure .
+
+wk:Hypothalamus
+    rdf:type :Brain_structure  .
+
+wk:Thalamus
+    rdf:type :Brain_structure .
+
+wk:Cerebellum
+    rdf:type :Brain_structure;
+    
+    :output_short wk:Pons .
+
+
+# Cell groups
+
+# In Substantia Nigra 
+
+wk:Pars_reticulata
+    rdf:type :Cell_group ;
+
+    :output_very_short wk:Ventral_nuclear_group ; # thalamus 
+    :output_short wk:Pedunculopontine_nucleus ;
+
+    :Part_of_structure wk:Substantia_nigra .
+
+wk:Pars_compacta
+# Input from VTA 
+    rdf:type :Cell_group ;
+    rdf:type :PD_implication ;
+
+    :output_very_short wk:Caudate_nucleus ;
+    :output_very_short wk:Putamen ;
+
+    :Part_of_structure wk:Substantia_nigra .
+    
+
+# In Dorsal Striatum 
+
+# Main input: neo cortex (limbic structures are more a part of ventral striatum)
+
+wk:Caudate_nucleus 
+    rdf:type :Cell_group ;
+
+    :output_very_short wk:Pars_reticulata ;
+    :output_very_short wk:External_globus_pallidus ;
+
+    :Part_of_structure wk:Striatum .
+
+wk:Putamen
+    rdf:type :Cell_group ;
+
+    :output_very_short wk:Caudate_nucleus ;
+    :output_very_short wk:Internal_globus_pallidus ;
+    :output_very_short wk:External_globus_pallidus ;
+
+    :Part_of_structure wk:Striatum .
+
+
+# In Basal ganglia 
+
+# In Globus_pallidus
+
+wk:Internal_globus_pallidus
+    rdf:type :Cell_group ;
+    rdf:type :Target_DBS ;
+
+    :output_very_short wk:Ventral_nuclear_group ;
+    :output_very_short wk:Centromedian_nucleus ;
+
+    :Part_of_structure wk:Globus_pallidus .
+
+
+
+wk:External_globus_pallidus
+    rdf:type :Cell_group ;
+
+    :output_very_short wk:Subthalamic_nucleus ;
+
+    :Part_of_structure wk:Globus_pallidus .
+
+
+wk:Subthalamic_nucleus
+    rdf:type :Cell_group ;
+    rdf:type :Target_DBS ;
+
+
+    :output_very_short wk:Internal_globus_pallidus ;
+    :output_very_short wk:Pars_reticulata ;
+
+    :Part_of_system wk:Basal_ganglia .
+
+
+
+# In Pons 
+
+wk:Locus_ceruleus
+    rdf:type :Cell_group ;
+    rdf:type :PD_implication ;
+
+    :output_short wk:Basolateral_amygdala ; # receives input via central nucleus of amygdala
+    :output_medium wk:Entorhinal_cortex ; # Part of Hippocampal formation, sends inputs to hippocampus 
+    :output_short wk:Lateral_hypothalamus ; # bidirectional
+
+    # output to cerebral & cerebellum both are broad, remove if graph becomes too busy
+
+    :Part_of_structure wk:Pons .
+
+wk:Dorsal_raphe_nucleus
+    rdf:type :Cell_group ;
+    rdf:type :PD_implication ;
+
+    :output_medium wk:Entorhinal_cortex ;
+    :output_short wk:Basolateral_amygdala ;
+
+    :Part_of_structure wk:Pons .
+
+wk:Pedunculopontine_nucleus
+    rdf:type :Cell_group ;
+    rdf:type :Target_DBS ;
+
+
+    :output_short wk:Subthalamic_nucleus ;
+    :output_short wk:Pars_compacta ;
+    :output_short wk:Internal_globus_pallidus ;
+
+    :Part_of_structure wk:Pons .
+
+
+
+wk:Pontine_nuclei
+    rdf:type :Cell_group ;
+
+    :output_short wk:Cerebellum ;
+
+    :Part_of_structure wk:Pons .
+
+
+
+
+# In Hypothalamus
+
+wk:Lateral_hypothalamus
+    rdf:type :Cell_group ;
+
+    :output_short wk:Locus_ceruleus ;
+    :output_short wk:Paraventricular_nucleus ;
+    :output_short wk:Dorsal_raphe_nucleus ;
+
+    :Part_of_structure wk:Hypothalamus .
+
+
+ # Both secreters so do not have many outputs
+wk:Supraoptic_nucleus
+    rdf:type :Cell_group ;
+    rdf:type :PD_implication ;
+    :Part_of_structure wk:Hypothalamus .
+
+wk:Paraventricular_nucleus 
+    rdf:type :Cell_group ;
+    rdf:type :PD_implication ;
+    :Part_of_structure wk:Hypothalamus .
+
+
+# In Thalamus
+
+wk:Centromedian_nucleus
+    rdf:type :Cell_group ;
+    rdf:type :PD_implication ;
+
+
+    :output_very_short wk:Subthalamic_nucleus ;
+    :output_very_short wk:Putamen ;
+    :output_very_short wk:Parafascicular_nucleus ;
+    :output_medium wk:Nucleus_accumbens ;
+
+    :Part_of_structure wk:Thalamus .
+
+wk:Parafascicular_nucleus
+    rdf:type :Cell_group ;
+    rdf:type :PD_implication ;
+
+    :output_long wk:Pre_supplementary_motor_area ;
+    :output_very_short wk:Centromedian_nucleus ;
+    :output_medium wk:Nucleus_accumbens ;
+
+    :Part_of_structure wk:Thalamus .
+
+wk:Ventral_nuclear_group
+    rdf:type :Cell_group ;
+    rdf:type :Target_DBS ;
+
+    :output_long wk:Pre_supplementary_motor_area ;
+    :output_long wk:Premotor_cortex ;
+    :output_long wk:Primary_motor_cortex ;
+    :output_medium wk:Insular_cortex ;
+
+    :Part_of_structure wk:Thalamus .
+
+
+
+wk:Medial_dorsal_nucleus
+    rdf:type :Cell_group ;
+
+    :output_long wk:Prefrontal_cortex ;
+
+    :Part_of_structure wk:Thalamus .
+
+# In Amygdala
+
+wk:Basolateral_amygdala
+    rdf:type :Cell_group ;
+    rdf:type :PD_implication ;
+
+    :output_very_short wk:Central_nucleus_of_the_amygdala ;
+    :output_very_short wk:Cortical_nucleus ;
+    :output_medium wk:Nucleus_accumbens ;
+    :output_medium wk:Medial_dorsal_nucleus ;
+
+    :Part_of_structure wk:Amygdala .
+
+wk:Central_nucleus_of_the_amygdala
+    rdf:type :Cell_group ;
+
+    :output_short wk:Lateral_hypothalamus ;
+    :output_short wk:Locus_ceruleus ;
+    :output_medium wk:Basal_forebrain ; # broad
+    :output_short wk:Insular_cortex ;
+
+    :Part_of_structure wk:Amygdala . 
+
+wk:Cortical_nucleus
+    rdf:type :Cell_group ;
+    rdf:type :PD_implication ;
+
+
+    :output_short wk:Hypothalamus ; # broad remove if too noisy 
+    :output_medium wk:Anterior_olfactory_nucleus ;
+
+    :Part_of_structure wk:Amygdala .
+
+
+
+# Notes
+# a could be used instead of rdf:type but it makes it more confusing I think
+# . for full stop, ; for using the same subject
+# rdf should be fundamental things, while rdfs refers to more advanced (it is vocabulary built on top of rdf)
+# main purpose of using wikipedia labels is so that user is able to be directly linked to their pages on the website

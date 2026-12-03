@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <script src="https://d3js.org/d3.v7.min.js"></script> <!-- Loads the D3 library --> 
+
+    
+    <!-- CSS for cytoscape.JS should be included in head-->
+
+    <!-- look into later -->
+    <style> 
+    #graph {
+        width: 450px;
+        height: 300px;
+        display: block;
+    }
+    </style>
+
+    <script src="https://unpkg.com/cytoscape/dist/cytoscape.min.js"></script>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1> RDF network for DBS in PD</h1>
+
+    <p>
+    Parkinson's Disease (PD) is an age-related neurodegenerative disorder, characterized by three main motor symptoms (bradykinesia, rest tremors and muscle rigidity) as well as some non-motor symptoms (cognitive-impairment, sleep disorders, hyposmia, etc.).  
+    It is caused by a progressive degeneration of dopaminergic neurons in the substantia nigra. This causes dysfunction within the balaance of the direct and indirect pathways of the basal ganglia, which is though to be the main contributor to PD's motor symptoms. 
+    </p>
+
+    <p>
+    There is no known cure for PD, however it can be treated by replacing the depleted dopamine levels through pharmacological means, such as dopamine precursors (e.g. levodopa) or inhibitors of metabolic dopamine enzymes. If a patient does not respond to these standard treatments, they may become eligible for Deep Brain Stimulation (DBS) instead.
+    DBS is a type of neurostimulation therapy, where an electrode is placed within the patient's brain to emit electrical current to its surrounding neural tissue in accordance to a patient's or a doctor's parameters. It has been approved for the treatment of PD, but also for the treatment of treatment-refractory OCD, epilepsy and research is being done to see if it can be used in other disorders (such as severe anorexia).
+    The mechanisms by which DBS treats PD are not well understood; it is though to be mimicking the effects of virtual lesions by inhibiting neural tissue that conttributes to the symptoms of the disease.  
+    </p>
+
+    <p>
+    On this website the application of DBS is explored from a RDF network perspective. Several different regions related to PD pathology, as well as commonly used DBS targets have all been connected in an RDF-graph that shows their connections to diseased as well as non-diseased neural tissue. 
+    This allows any user to use the graph to answer or gain info on a multitide of research questions regarding PD or DBS treatment. Such as:
+    </p>
+    <p>
+    "What are the key networks involved in PD pathology, which ones are only in the basal ganglia/cerebral cortex/etc. ?"
+    "How do different PD regions connect to the rest of the brain?"
+    "What regions connect to previously succesfull DBS-targets, and could therefore serve as potentially new targets?"
+
+    </p>
+    To keep graph as simple and user friendly as possible, all data used regarding the connections between regions was based on the information readily available on Wikipedia. Any node that has a designated wikipedia page can be clicked to be linked to their page directly. 
+    Though this limits the graph in its complexity, it does not depend on any additional software and can help the user easily find more information on any structure or system.  
+    The only additional sources used where (Garrett E.Alexander, 2022) & (Zhiqi Mao , et al., 2019) for finding the key implicated areas, as well as the commonly used DBS targets. All other info on the code behind the graph can be found on this website's github page under 'Documentation'.    
+    </p>
+
+    <h2> Wikipedia based RDF graph </h2>
+
+    <div id="graph"></div>
+
+    <h3> Sources <h/3>
+    <p>
+    Garrett E.Alexander. (2022). Biology of Parkinson’s disease: pathogenesis and pathophysiology of a multisystem neurodegenerative disorder. Retrieved from Taylor and Francis: https://www.tandfonline.com/doi/full/10.31887/DCNS.2004.6.3/galexander
+    </p>
+
+    <p>
+    Zhiqi Mao , Zhipei Ling, Longsheng Pan, Xin Xu, Zhiqiang Cui, Shuli Liang, & Xinguan Yu. (2019). Comparison of Efficacy of Deep Brain Stimulation of Different Targets in Parkinson's Disease: A Network Meta-Analysis. Retrieved from Frontiers: https://www.frontiersin.org/journals/aging-neuroscience/articles/10.3389/fnagi.2019.00023/full
+    </p>
+
+    
+
+    <script src="JS_graph4.js"></script>
+
+    <style>
+        #graph {
+            width: 100%;
+            height: 600px;
+            border: 1px solid black;
+        }
+    </style>
+
+</body>
+</html>

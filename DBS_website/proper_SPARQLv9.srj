@@ -1,0 +1,2715 @@
+{
+  "head" : {
+    "vars" : [
+      "s",
+      "p",
+      "o"
+    ]
+  },
+  "results" : {
+    "bindings" : [
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/Brain_system"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "http://www.w3.org/2000/01/rdf-schema#Class"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/Cell_group"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "http://www.w3.org/2000/01/rdf-schema#Class"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Cerebral_cortex"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/Brain_area"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Subthalamic_nucleus"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/Cell_group"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Subthalamic_nucleus"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/Target_DBS"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Thalamus"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/Brain_structure"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Hypothalamus"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/Brain_structure"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Hippocampus"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/Brain_structure"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Amygdala"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/Brain_structure"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Pons"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/Brain_structure"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Striatum"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/Brain_structure"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Basal_ganglia"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/Brain_system"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/External_globus_pallidus"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/Cell_group"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Internal_globus_pallidus"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/Cell_group"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Internal_globus_pallidus"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/Target_DBS"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Substantia_nigra"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/Brain_structure"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Cerebellum"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/Brain_structure"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Basal_forebrain"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/Brain_system"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Locus_ceruleus"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/Cell_group"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Locus_ceruleus"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/PD_implication"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Dorsal_raphe_nucleus"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/Cell_group"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Dorsal_raphe_nucleus"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/PD_implication"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Pedunculopontine_nucleus"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/Cell_group"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Pedunculopontine_nucleus"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/Target_DBS"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Supraoptic_nucleus"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/Cell_group"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Supraoptic_nucleus"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/PD_implication"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Paraventricular_nucleus"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/Cell_group"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Paraventricular_nucleus"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/PD_implication"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Centromedian_nucleus"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/Cell_group"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Centromedian_nucleus"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/PD_implication"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Basolateral_amygdala"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/Cell_group"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Basolateral_amygdala"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/PD_implication"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Cortical_nucleus"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/Cell_group"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Cortical_nucleus"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/PD_implication"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Parahippocampal_gyrus"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/Brain_structure"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Parahippocampal_gyrus"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/PD_implication"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Insular_cortex"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/Brain_structure"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Insular_cortex"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/PD_implication"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Nucleus_basalis"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/Cell_group"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Nucleus_basalis"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/PD_implication"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Anterior_olfactory_nucleus"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/Cell_group"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Anterior_olfactory_nucleus"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/PD_implication"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Nucleus_accumbens"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/Cell_group"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Parafascicular_nucleus"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/Cell_group"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Parafascicular_nucleus"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/PD_implication"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/Brain_area"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "http://www.w3.org/2000/01/rdf-schema#Class"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/Brain_structure"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "http://www.w3.org/2000/01/rdf-schema#Class"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/PD_implication"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "http://www.w3.org/2000/01/rdf-schema#Class"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Hippocampal_formation"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/Brain_system"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Prefrontal_cortex"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/Brain_structure"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Entorhinal_cortex"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/Brain_structure"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Medial_dorsal_nucleus"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/Cell_group"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Lateral_hypothalamus"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/Cell_group"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Premotor_cortex"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/Brain_structure"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Dentate_gyrus"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/Brain_structure"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Primary_motor_cortex"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/Brain_structure"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Putamen"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/Cell_group"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Pontine_nuclei"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/Cell_group"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Ventral_nuclear_group"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/Cell_group"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Ventral_nuclear_group"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/Target_DBS"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Globus_pallidus"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/Brain_structure"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Pre_supplementary_motor_area"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/Brain_structure"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Pre_supplementary_motor_area"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/PD_implication"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Pars_reticulata"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/Cell_group"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Pars_compacta"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/Cell_group"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Pars_compacta"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/PD_implication"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Caudate_nucleus"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/Cell_group"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Central_nucleus_of_the_amygdala"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/Cell_group"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/output_general"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/output_long"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/output_medium"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/output_short"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/output_very_short"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/Part_of_area"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/Part_of_system"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/Part_of_structure"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/Target_DBS"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "http://www.w3.org/2000/01/rdf-schema#Class"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Striatum"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/output_long"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Premotor_cortex"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Parafascicular_nucleus"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/output_long"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Pre_supplementary_motor_area"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Prefrontal_cortex"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/output_long"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Amygdala"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Prefrontal_cortex"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/output_long"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Entorhinal_cortex"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Prefrontal_cortex"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/output_long"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Medial_dorsal_nucleus"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Prefrontal_cortex"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/output_long"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Lateral_hypothalamus"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Medial_dorsal_nucleus"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/output_long"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Prefrontal_cortex"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Premotor_cortex"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/output_long"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Striatum"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Premotor_cortex"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/output_long"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Ventral_nuclear_group"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Primary_motor_cortex"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/output_long"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Subthalamic_nucleus"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Primary_motor_cortex"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/output_long"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Putamen"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Primary_motor_cortex"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/output_long"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Pontine_nuclei"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Ventral_nuclear_group"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/output_long"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Premotor_cortex"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Ventral_nuclear_group"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/output_long"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Primary_motor_cortex"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Ventral_nuclear_group"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/output_long"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Pre_supplementary_motor_area"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Globus_pallidus"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/output_long"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Pre_supplementary_motor_area"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Hippocampus"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/output_medium"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Basolateral_amygdala"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Hippocampus"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/output_medium"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Anterior_olfactory_nucleus"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Hippocampus"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/output_medium"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Nucleus_accumbens"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Locus_ceruleus"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/output_medium"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Entorhinal_cortex"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Dorsal_raphe_nucleus"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/output_medium"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Entorhinal_cortex"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Centromedian_nucleus"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/output_medium"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Nucleus_accumbens"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Basolateral_amygdala"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/output_medium"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Nucleus_accumbens"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Basolateral_amygdala"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/output_medium"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Medial_dorsal_nucleus"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Cortical_nucleus"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/output_medium"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Anterior_olfactory_nucleus"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Insular_cortex"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/output_medium"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Amygdala"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Nucleus_basalis"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/output_medium"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Cerebral_cortex"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Parafascicular_nucleus"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/output_medium"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Nucleus_accumbens"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Entorhinal_cortex"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/output_medium"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Anterior_olfactory_nucleus"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Ventral_nuclear_group"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/output_medium"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Insular_cortex"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Central_nucleus_of_the_amygdala"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/output_medium"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Basal_forebrain"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Cerebellum"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/output_short"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Pons"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Locus_ceruleus"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/output_short"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Basolateral_amygdala"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Locus_ceruleus"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/output_short"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Lateral_hypothalamus"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Dorsal_raphe_nucleus"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/output_short"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Basolateral_amygdala"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Pedunculopontine_nucleus"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/output_short"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Subthalamic_nucleus"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Pedunculopontine_nucleus"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/output_short"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Internal_globus_pallidus"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Pedunculopontine_nucleus"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/output_short"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Pars_compacta"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Cortical_nucleus"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/output_short"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Hypothalamus"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Parahippocampal_gyrus"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/output_short"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Dentate_gyrus"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Nucleus_accumbens"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/output_short"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Globus_pallidus"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Prefrontal_cortex"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/output_short"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Premotor_cortex"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Lateral_hypothalamus"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/output_short"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Locus_ceruleus"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Lateral_hypothalamus"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/output_short"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Dorsal_raphe_nucleus"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Lateral_hypothalamus"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/output_short"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Paraventricular_nucleus"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Premotor_cortex"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/output_short"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Prefrontal_cortex"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Pontine_nuclei"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/output_short"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Cerebellum"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Pre_supplementary_motor_area"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/output_short"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Prefrontal_cortex"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Pars_reticulata"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/output_short"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Pedunculopontine_nucleus"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Central_nucleus_of_the_amygdala"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/output_short"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Locus_ceruleus"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Central_nucleus_of_the_amygdala"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/output_short"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Insular_cortex"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Central_nucleus_of_the_amygdala"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/output_short"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Lateral_hypothalamus"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Subthalamic_nucleus"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/output_very_short"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Internal_globus_pallidus"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Subthalamic_nucleus"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/output_very_short"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Pars_reticulata"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Hippocampus"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/output_very_short"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Parahippocampal_gyrus"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/External_globus_pallidus"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/output_very_short"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Subthalamic_nucleus"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Internal_globus_pallidus"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/output_very_short"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Centromedian_nucleus"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Internal_globus_pallidus"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/output_very_short"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Ventral_nuclear_group"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Centromedian_nucleus"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/output_very_short"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Subthalamic_nucleus"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Centromedian_nucleus"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/output_very_short"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Parafascicular_nucleus"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Centromedian_nucleus"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/output_very_short"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Putamen"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Basolateral_amygdala"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/output_very_short"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Cortical_nucleus"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Basolateral_amygdala"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/output_very_short"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Central_nucleus_of_the_amygdala"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Parahippocampal_gyrus"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/output_very_short"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Hippocampus"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Parafascicular_nucleus"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/output_very_short"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Centromedian_nucleus"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Entorhinal_cortex"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/output_very_short"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Hippocampus"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Entorhinal_cortex"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/output_very_short"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Dentate_gyrus"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Premotor_cortex"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/output_very_short"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Primary_motor_cortex"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Dentate_gyrus"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/output_very_short"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Hippocampus"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Primary_motor_cortex"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/output_very_short"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Premotor_cortex"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Putamen"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/output_very_short"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/External_globus_pallidus"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Putamen"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/output_very_short"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Internal_globus_pallidus"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Putamen"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/output_very_short"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Caudate_nucleus"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Pars_reticulata"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/output_very_short"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Ventral_nuclear_group"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Pars_compacta"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/output_very_short"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Putamen"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Pars_compacta"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/output_very_short"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Caudate_nucleus"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Caudate_nucleus"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/output_very_short"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/External_globus_pallidus"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Caudate_nucleus"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/output_very_short"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Pars_reticulata"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Basal_forebrain"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/Part_of_area"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Cerebral_cortex"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Parahippocampal_gyrus"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/Part_of_area"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Cerebral_cortex"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Insular_cortex"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/Part_of_area"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Cerebral_cortex"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Hippocampal_formation"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/Part_of_area"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Cerebral_cortex"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Prefrontal_cortex"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/Part_of_area"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Cerebral_cortex"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Premotor_cortex"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/Part_of_area"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Cerebral_cortex"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Primary_motor_cortex"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/Part_of_area"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Cerebral_cortex"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Pre_supplementary_motor_area"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/Part_of_area"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Cerebral_cortex"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Subthalamic_nucleus"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/Part_of_system"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Basal_ganglia"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Hippocampus"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/Part_of_system"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Hippocampal_formation"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Striatum"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/Part_of_system"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Basal_ganglia"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Substantia_nigra"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/Part_of_system"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Basal_ganglia"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Nucleus_basalis"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/Part_of_system"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Basal_forebrain"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Anterior_olfactory_nucleus"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/Part_of_system"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Basal_forebrain"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Nucleus_accumbens"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/Part_of_system"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Basal_forebrain"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Entorhinal_cortex"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/Part_of_system"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Hippocampal_formation"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Dentate_gyrus"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/Part_of_system"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Hippocampal_formation"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Globus_pallidus"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/Part_of_system"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Basal_ganglia"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/External_globus_pallidus"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/Part_of_structure"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Globus_pallidus"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Internal_globus_pallidus"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/Part_of_structure"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Globus_pallidus"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Locus_ceruleus"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/Part_of_structure"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Pons"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Dorsal_raphe_nucleus"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/Part_of_structure"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Pons"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Pedunculopontine_nucleus"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/Part_of_structure"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Pons"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Supraoptic_nucleus"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/Part_of_structure"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Hypothalamus"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Paraventricular_nucleus"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/Part_of_structure"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Hypothalamus"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Centromedian_nucleus"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/Part_of_structure"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Thalamus"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Basolateral_amygdala"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/Part_of_structure"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Amygdala"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Cortical_nucleus"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/Part_of_structure"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Amygdala"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Parafascicular_nucleus"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/Part_of_structure"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Thalamus"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Medial_dorsal_nucleus"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/Part_of_structure"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Thalamus"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Lateral_hypothalamus"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/Part_of_structure"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Hypothalamus"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Putamen"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/Part_of_structure"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Striatum"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Pontine_nuclei"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/Part_of_structure"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Pons"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Ventral_nuclear_group"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/Part_of_structure"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Thalamus"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Pars_reticulata"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/Part_of_structure"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Substantia_nigra"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Pars_compacta"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/Part_of_structure"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Substantia_nigra"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Caudate_nucleus"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/Part_of_structure"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Striatum"
+        }
+      },
+      {
+        "s" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Central_nucleus_of_the_amygdala"
+        },
+        "p" : {
+          "type" : "uri",
+          "value" : "https://DBS_namespace_penguin.org/Part_of_structure"
+        },
+        "o" : {
+          "type" : "uri",
+          "value" : "https://en.wikipedia.org/wiki/Amygdala"
+        }
+      }
+    ]
+  }
+}
