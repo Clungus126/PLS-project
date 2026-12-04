@@ -1,0 +1,200 @@
+JS_graph4 Documentation
+
+promise_1 = fetch('proper_SPARQLv9.srj')
+Fetch (unlike normal functions) will work asynchronously, as in it will give a temporary output (a promise) before it is done actually fetching the srj file. 
+This forces you to use asynchronous friendly functions like .then(), which will only run when the promise is actually done (and before this it will
+also return a promise as output). If you use anything else it won't work because they can't handle promises as inputs. 
+In actual web development this is useful, because it means other things an get done already before something else finishes; for my project
+it is mostly an annoyance. I have used promise definitions only for personal preference (allows me to put testing functions in between, otherwise one of the .then() will use the wrong output), you can also:
+fetch()
+    .then()
+    .then()
+
+promise_2 = promise_1.then(response => response.json())
+.json() turns srj (body of text) into a promise that will eventually become a json JS object
+
+promise_2.then(data => console.log(data.results.bindings))
+Data structure looks like this at this stage:
+[o
+: 
+{type: 'uri', value: 'http://www.w3.org/2000/01/rdf-schema#Class'}
+p
+: 
+{type: 'uri', value: 'http://www.w3.org/1999/02/22-rdf-syntax-ns#type'}
+s
+: 
+{type: 'uri', value: 'https://DBS_namespace_penguin.org/Brain_system'}
+]
+Array of objects for every s, o & p (object names) with key type: URI & value: [the actual URI]  (from head - results, under results under binding, that is why two dot operators are required)
+
+promise_2.then(data => {
+        const bindings = data.results.bindings;
+(Reminder data is the variable name we give to what comes before the dot operator of then(), => { are all the functions we apply to this data)
+
+const RDF_TYPE =
+            "http://www.w3.org/1999/02/22-rdf-syntax-ns#type";
+URI for the type property (this is the p for defining classes, we need to later assign a nodes classes to a format that cytoscape understands)
+
+function localName(uri) {
+            return uri.split(/[\/#]/).pop();
+        }
+.split() turns the string into an array based on the / or # 
+What is inside the input is a 'regular expression', so a pattern of strings we are looking for. More specifically, the /[]/ make it so that any of what is inside is 
+a valid reason to make a split (so / or #, another example /[A-Z]:\\/ would look for any capitalis letter). The \/ = /, done like this because / also indicates the start
+of the regular expression. This function combined with .pop() (which removes and returns the last element of an array as a string) allows us to get the labels (or names) from our URIs.
+
+//1. Store node types & relationships in empty map and empty array respectively
+const nodeTypes = new Map();
+I used a map instead of an object because at some point I was planning to use numerical values (Maps don't turn these into strings like objects do), however this idea has already been abandoned. Other function depend on this being a map, so I can't change it to an object:
+cont nodeTypes = {};
+
+const relationships = [];
+Array is used here (it will be filled with one object per element), later everything will be put into the cytoscape js elements array
+
+// 2. Process for every element of bindings, i.e. for each triple object
+bindings.forEach(triple => {
+
+            const s = triple.s.value;
+            const p = triple.p.value;
+            const o = triple.o.value;
+Just defining constants for the different keys & their values of bindings
+
+if (p === RDF_TYPE) {
+
+                // Store the type of the subject
+                if (!nodeTypes.has(s)) {
+                    nodeTypes.set(s, []);}
+Allows us to store an array of classes as a value to a node. Predicate == RDF_type means the relationship is classifying a node,
+if !nodeTypes.has(s), ensures that the same node does not get used as a key twice & gets an empty array created for its value
+(.has() just returns a boolean, .set() puts in a key & value into the nodeTypes)
+
+nodeTypes.get(s).push(localName(o));
+if the nodetype is already present (condition above is not met) than we add a class to the value array of the node
+(.get(s) gets us the element .push() puts in an element at the end of the array, localName extracts a name from a URI)
+Example nodetype:
+key
+: 
+"https://DBS_namespace_penguin.org/Brain_system"
+value
+: 
+['Class']
+
+
+else {
+
+                // Store the relationship between subject and object
+                relationships.push({
+                    source: s,
+                    target: o,
+                    predicate: p
+                });
+If p =/ RDF_type than that means the connection is functional or hierarchical (so a connection we actually want to showcase). It is added in our relationship array in a 
+form that cytoscape can use:
+0
+: 
+{source: 'https://en.wikipedia.org/wiki/Striatum', target: 'https://en.wikipedia.org/wiki/Premotor_cortex', predicate: 'https://DBS_namespace_penguin.org/output_long'}
+
+
+// 3. Collect unique node IDs
+
+const nodeIDs = new Set(nodeTypes.keys());
+Turns our nodeTypes into a list of all unique node IDs (so their URIs), Set automatically removes any possible duplicates, I only realised later this is not really necessary, because there will not be duplicates in the keys to begin with. I used Set here because I was worried values would also be included (thus duplicating the keys), but this is not the case. Also the function above already (!ifnodetype.has(s)) ensures we don't create new key-value pairs for nodes already present.
+
+        // Extracts unique IDs (sources or targets) by iterating over relationships
+        relationships.forEach(rel => {
+            nodeIDs.add(rel.source);
+            nodeIDs.add(rel.target);
+        });
+Function that has been outdated. I did not know when I was making this initially if I wanted to classify every node, in hindsight the answer is pretty obvious, but this function makes it possible to extract any URI that does not have a type (and therefore does not undergo the functions for p == RDF_TYPE is true).
+
+// 4. Convert nodes into Cytoscape format
+Cytoscape expects nodes an edges as an array with data:{
+id: // needed for all
+source & target: needed for edges
+additional info (like type): self-explanatory
+Wanted to use this to add numerical data into the RDF graph as well (specifically the success rates of DBS-targets, because the selector can easily be used to make
+different styles for different ranges of success rates (e.g. selector: 'node[success_rate >= 0.5)
+
+const nodes = Array.from(nodeIDs).map(id => ({
+            // Note: Cytoscape expects data for every element, that's why it needs to be there
+            data: {
+                id: id,
+                label: localName(id),
+                type: nodeTypes.get(id) || ["Entity"]  
+                // If a node doesn't have a type it is an entity
+                // Good for if I forget to add it in or something 
+            }
+        }));
+Turns the map into an array .map() applies this to every element (id) of our nodeIDs map. The type will always be an array due to how the nodeType function is structured. || ["Entity"] was for any potential node without a class, again this function is not really necessary with how every node is classified.
+
+const edges = relationships.map((rel, index) => ({
+            data: {
+                id: "edge-" + index,
+                source: rel.source,
+                target: rel.target,
+                label: localName(rel.predicate)
+            }
+        }));
+
+
+Same thing but for the edges instead. Not that much different from how relationships looked before, only thing that is really added is id and label (sidenote: the data thing is a cytoscape thing, I'm not sure how important it is but this works).
+
+// 6. Combine nodes and edges
+const elements = [...nodes, ...edges];
+Because they're all arrays they can just be put into one. Spread syntax (…) is used to take out the elements (objects) of each array and put them into one, otherwise
+elements = [[array1], [array2]] which cytoscape does not support. All elements (in the form of objects written out above) need to be in one array.
+
+// 7. Create the Cytoscape graph
+const cy = cytoscape({
+This function describes where to draw the graph (container), what style to give the graph (style), and what layout (layout). Is incredibly volatile, if you miss even one comma the whole graph will not be able to load.
+
+container: document.getElementById("graph"),
+container just points cytoscape towards where in the HTML the graph should be drawn, document goes into the HTML and getElementById then retrieves the element I have called 'graph'.
+
+Style is pretty self-explanatory, you use selector to get a specific element ("element", "node", "edge", etc.) and pick out those elements that achieve a specific
+condition (e.g. selector: "node[type.0 = 'Brain_area']" make sure you use " ' for the different things here!).
+Does not play nice with normal javascript functions from what I have experienced (or I couldn't make them work at least). For an overview of the different conditions check https://js.cytoscape.org/#selectors/data.
+
+"node[type.0 = 'Brain_area']"
+.0 is used here because I could not figure out a way to get the selector to see if just any element was present (that would have been better because it would make assigning classes a lot more flexible, the most important class would be initialized first (deciding the font, background_color, etc.) and subclasses could be initialized afterwards (a star for Target_DBS, a triangle for PD_implication etc.). Because of this classes always need to be in the order of:
+Structure_class 
+Subclasses
+Not a very elegant or flexible system, I also do not know what causes certain triples to come up earlier than other ones. Even when I ordered them alphabetically DBS_target would always come up before Cell_group, causing errors. This is why I renamed it to Target_DBS (so it is probably an alphabetical issue, not sure why ordering it did not fix things). I could not figure out a good way to communicate in the graph that something is both PD_implication and a Target_DBS, so for now all nodes only have one subclass (all nodes with the PD_implication and Target_DBS were only given Target_DBS).
+
+For layout I had spent an enormous amount of time trying to get the 'cose' layout to work. Cose uses different forces (repulsion between nodes, idealEdge lengths, temperature (a measure of how much the node diffuses, etc.) to make a graph where every node is placed as an outcome of these different forces (it is analogous to a network of molecules all subject to different forces and interactions). I spent multiple days trying to optimize the parameters, but no matter what I did I could not create a graph that was visually clear. So in the end I opted to just place them manually, which took some time (though not as long as me trying to figure out cose) and the end result is a lot better. Manual placing also allows me to make a legend, it is also possible in cose but it is very buggy (if you put the nodes of the legenda to close to each other they will fly away to random spots due to node repulsion and because they aren't connected to anything else). Cose is a lot more flexible and easier to use for other users (because they can use the infrastructure already present instead of having to put in their own location in the archaic cytoscape) but a preset layout just works a lot better for this system that has so many connections.
+
+cy.filter('node[label = "output_general"]').remove()
+This just removes a property class for general_outputs (see the turtle file for more details). It's never really used, so I needed to remove the node that represents it. This function is also outside of the layout or style and even outside the config of the graph itself, as I already said: regular JS does not work well inside the cytoscape graph object.
+
+cy.on('tap', 'node', function(event) {
+
+            // Get the clicked node
+            const node = event.target;
+
+            // Get its ID (which is the Wikipedia URL)
+            const url = node.id();
+
+            // Only open URLs that point to Wikipedia
+            if (url.startsWith("https://en.wikipedia.org/wiki/")) {
+
+                window.open(url, '_blank');
+
+            }
+
+        });
+Last important code, this block makes it so that when users click on a node they are automatically linked to that nodes Wikipedia page (if it has one).
+cy.on() takes an event ('tap') for a specific element ('node', in the cytoscape documentation this is called the selector, or array of elements that event can be done to) and then applies a specific function. We extract the thing we clicked by even.target, we acquire its url via .id(), we check if it starts with Wikipedia and if it does
+window.open(url, '_blank') opens a new window with that url. window is similar to document in that it refers to our browser, open is self-explanatory, _blank makes it so a new window is opened.
+
+
+
+
+
+
+
+
+
+
+
+
+
